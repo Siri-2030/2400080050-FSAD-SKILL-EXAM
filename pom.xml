@@ -20,7 +20,7 @@
         <dependency>
             <groupId>org.hibernate.orm</groupId>
             <artifactId>hibernate-core</artifactId>
-            <version>${hibernate.version}</version>
+            <version>6.4.4.Final</version>
         </dependency>
 
         <!-- Hibernate JPA API -->
@@ -34,7 +34,7 @@
         <dependency>
             <groupId>mysql</groupId>
             <artifactId>mysql-connector-java</artifactId>
-            <version>${mysql.version}</version>
+            <version>8.3.0</version>
         </dependency>
 
         <!-- Logging (SLF4J + Logback) -->
